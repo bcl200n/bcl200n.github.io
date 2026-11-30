@@ -357,6 +357,18 @@
   @media (prefers-reduced-motion:reduce){
     *{scroll-behavior:auto !important;transition:none !important}
   }
+  #resumes{--section-accent:#1d4f91;--section-soft:#edf4ff}
+  #senhong-lab{--section-accent:#146c54;--section-soft:#eef8f3}
+  .academic-cv{display:flex;justify-content:space-between;align-items:center;gap:24px;background:#fff}
+  .academic-cv>div:first-child{flex:1}.academic-cv .inline-actions{max-width:260px}
+  .cv-label{display:inline-block;font-size:14px;font-weight:750;color:#1d4f91;margin-bottom:8px}
+  .lab-highlights{margin:20px 0}.lab-context{font-size:15px;color:#48586b;margin:18px 0 22px}
+  .lab-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .lab-video-card{border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden;min-width:0}
+  .section{scroll-margin-top:90px}
+  .lab-video-card video{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;background:#101b24}
+  .lab-video-copy{padding:18px}.lab-video-copy p{font-size:15px;color:#48586b}.lab-video-copy a{font-size:14px;font-weight:700}
+  @media(max-width:720px){.academic-cv{display:block}.academic-cv .inline-actions{max-width:none;margin-top:16px}.lab-video-grid{grid-template-columns:1fr}.navlinks{font-size:14px}}
 </style>
 </head>
 <body>
@@ -369,6 +381,8 @@
       <a href="#publications"><span data-lang="zh">论文著述</span><span data-lang="en">Publications</span></a>
       <a href="#current-work"><span data-lang="zh">近期工作</span><span data-lang="en">Current Work</span></a>
       <a href="#projects"><span data-lang="zh">项目</span><span data-lang="en">Projects</span></a>
+      <a href="#senhong-lab"><span data-lang="zh">森泓 AI Lab</span><span data-lang="en">Senhong AI Lab</span></a>
+      <a href="#resumes"><span data-lang="zh">简历</span><span data-lang="en">CVs</span></a>
       <a href="#contact"><span data-lang="zh">联系</span><span data-lang="en">Contact</span></a>
     </nav>
     <div class="lang-switch" aria-label="Language switch">
@@ -387,10 +401,10 @@
     <div class="hero-actions">
       <a class="btn primary" href="#research">Research Focus</a>
       <a class="btn" href="#embedded"><span data-lang="zh">软硬件项目</span><span data-lang="en">Hardware + AI</span></a>
-      <a class="btn" href="#resumes"><span data-lang="zh">两套简历 · 20261108</span><span data-lang="en">Two CV Tracks · 20261108</span></a>
+      <a class="btn" href="#resumes"><span data-lang="zh">学术与专业简历</span><span data-lang="en">Academic & Professional CVs</span></a>
       <a class="btn" href="#publications">Publications</a>
-      <a class="btn" href="Chunlin_Bian_CV_EN.pdf?v=20261108-nameweight" target="_blank" rel="noreferrer">English CV</a>
-      <a class="btn" href="Chunlin_Bian_CV_CN.pdf?v=20261108-portrait" target="_blank" rel="noreferrer">中文简历</a>
+      <a class="btn" href="Chunlin_Bian_Academic_CV_EN.pdf?v=20261130" target="_blank" rel="noreferrer">Academic CV · EN</a>
+      <a class="btn" href="Chunlin_Bian_Academic_CV_CN.pdf?v=20261130" target="_blank" rel="noreferrer">中文学术简历</a>
     </div>
     <div class="stats" aria-label="Profile highlights">
       <div class="stat"><b>10+</b><span>years teaching and research</span></div>
@@ -443,6 +457,22 @@
     </div>
   </section>
 
+  <section class="section" id="resumes">
+    <div class="section-head"><h2><span data-lang="zh">学术与专业简历</span><span data-lang="en">Academic & Professional CVs</span></h2><p class="section-note"><span data-lang="zh">按用途选择 · 学术版与专业方向版均提供中英文 PDF</span><span data-lang="en">Choose by purpose · Chinese and English PDFs for each track</span></p></div>
+    <article class="project-card academic-cv">
+      <div><span class="cv-label"><span data-lang="zh">学术版</span><span data-lang="en">Academic</span></span>
+      <h3><span data-lang="zh">教育背景、论文著述与科研经历</span><span data-lang="en">Education, publications and research experience</span></h3>
+      <p data-lang="zh">涵盖研究方向、高校教学、科研项目、国际学术活动、专利与软件著作权，适用于学术交流与科研合作。</p>
+      <p data-lang="en">Research interests, university teaching, funded projects, international academic activities, patents and research software.</p>
+      <p class="meta"><span data-lang="zh">2026年11月30日上传</span><span data-lang="en">Uploaded 30 November 2026</span></p></div>
+      <div class="inline-actions"><a class="btn primary" href="Chunlin_Bian_Academic_CV_CN.pdf?v=20261130" target="_blank" rel="noreferrer">中文学术简历 PDF</a><a class="btn" href="Chunlin_Bian_Academic_CV_EN.pdf?v=20261130" target="_blank" rel="noreferrer">Academic CV · English PDF</a></div>
+    </article>
+    <div class="grid2" style="margin-top:14px">
+<article class="project-card"><h3><span data-lang="zh">嵌入式应用 / 具身智能 / 软硬件协同</span><span data-lang="en">Embedded Applications / Embodied AI</span></h3><p class="muted" data-lang="zh">突出视频算法实现、智能台灯UI与代码优化、InSAR监测及雷达角反射器相关研发实践。</p><p class="muted" data-lang="en">Highlights video-algorithm implementation, smart-lamp UI/code, InSAR monitoring, and radar-reflector research.</p><div class="inline-actions"><a class="btn" href="assets/resumes/20261108/Chunlin_Bian_Embedded_CN_20261108.pdf?v=20261108-portrait" target="_blank" rel="noreferrer">中文 PDF</a><a class="btn" href="assets/resumes/20261108/Chunlin_Bian_Embedded_EN_20261108.pdf?v=20261108-nameweight" target="_blank" rel="noreferrer">English PDF</a></div></article>
+<article class="project-card"><h3><span data-lang="zh">全栈开发 / AI应用 / 城市智能系统</span><span data-lang="en">Full-Stack Development / AI Applications</span></h3><p class="muted" data-lang="zh">突出股伴AI的前后端、数据接口与AI工作流，结合视频分析和智能台灯实践，保留科研与规划工作基础。</p><p class="muted" data-lang="en">Emphasizes StockMate AI frontend/backend delivery, data APIs, and AI workflows, alongside video-analysis and smart-lamp practice.</p><div class="inline-actions"><a class="btn" href="assets/resumes/20261108/Chunlin_Bian_FullStack_CN_20261108.pdf?v=20261108-portrait" target="_blank" rel="noreferrer">中文 PDF</a><a class="btn" href="assets/resumes/20261108/Chunlin_Bian_FullStack_EN_20261108.pdf?v=20261108-nameweight" target="_blank" rel="noreferrer">English PDF</a></div></article>
+    </div>
+  </section>
+
   <section class="section" id="work">
     <h2><span data-lang="zh">工作经历</span><span data-lang="en">Work Experience</span></h2>
     <div class="timeline">
@@ -492,6 +522,34 @@
       <li>Bian C, Meng G, Guo N, et al. Research on smart healing and resilient landscape creation in Southwest China. <i>Architecture & Culture</i>, 2025.</li>
       <li>Bian C, Tang M. <i>Ecological Urbanism</i>. Wuhan: Huazhong University of Science and Technology Press, 2015.</li>
     </ul>
+  </section>
+
+  <section class="section" id="senhong-lab">
+    <div class="section-head"><h2><span data-lang="zh">森泓 AI Lab 工作成果</span><span data-lang="en">Senhong AI Lab · Research Highlights</span></h2><p class="section-note"><span data-lang="zh">数字林业 · 具身智能 · 轮足机器人</span><span data-lang="en">Digital forestry · Embodied AI · Wheel-legged robotics</span></p></div>
+    <p data-lang="zh">围绕山地森林弱信号导航、轮足机器狗强化学习训练与混交林抚育，构建从数字地形、运动控制到样地碳汇核算的研究流程。以下展示《数字田野》2026年11月28日增订书稿中的阶段性研究与配套动画。</p>
+    <p data-lang="en">Research connects forest terrain modelling, reinforcement learning for wheel-legged robots, mixed-stand tending and plot-level carbon accounting. These highlights and animations accompany the 28 November 2026 revision of the Digital Field manuscript.</p>
+    <div class="grid3 lab-highlights">
+      <div class="mini"><h3>H-RMA-Nav</h3><p data-lang="zh">结合 PPO 教师课程训练、时序信念学生网络与置信门控，应对陡坡和外感受断联。</p><p data-lang="en">PPO teacher curricula, temporal student policies and confidence gating address steep terrain and sensor outages.</p></div>
+      <div class="mini"><h3>ForestPlot-RMA</h3><p data-lang="zh">连接自然语言任务解析、轮足与机械臂协同、选择性抚育及样地碳汇核证。</p><p data-lang="en">Links language-based task parsing, coordinated base–arm control, selective tending and plot carbon accounting.</p></div>
+      <div class="mini"><h3><span data-lang="zh">数字孪生森林</span><span data-lang="en">Digital twin forests</span></h3><p data-lang="zh">研究弱网任务同步、271个林班的机队规划，以及多源遥感与区域碳收支核算。</p><p data-lang="en">Explores weak-network task synchronisation, fleet planning across 271 forest compartments and regional carbon accounting.</p></div>
+    </div>
+    <p class="lab-context" data-lang="zh"><strong>验证阶段：</strong>以下机器狗动画为 MuJoCo 刚体接触动力学仿真。书稿报告了900万步教师训练与16轮 DAgger 蒸馏；真实地形数据用于构建仿真环境，实机部署与长期野外验证仍待推进。</p>
+    <p class="lab-context" data-lang="en"><strong>Validation stage:</strong> The robot animations show MuJoCo rigid-body contact simulations. The manuscript reports 9 million teacher-training steps and 16 DAgger rounds. Real terrain data informs the simulation; hardware deployment and long-term field validation remain future work.</p>
+    <div class="lab-video-grid"><article class="lab-video-card">
+  <video controls playsinline preload="none" poster="forestrobo/videos/v1-poster.jpg" aria-label="陡脊自主绕行仿真动画"><source src="forestrobo/videos/v1_steep_ridge_detour.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
+  <div class="lab-video-copy"><h3><span data-lang="zh">陡脊自主绕行</span><span data-lang="en">Steep-ridge detour</span></h3><p data-lang="zh">在正面不可直攀的陡脊场景中，结合局部地形建图与 CVaR 测地线规划，寻找侧翼可通行路径。</p><p data-lang="en">Local terrain mapping and CVaR geodesic planning route the robot around an unclimbable ridge.</p><a href="forestrobo/videos/v1_steep_ridge_detour.mp4" target="_blank" rel="noreferrer"><span data-lang="zh">单独打开动画</span><span data-lang="en">Open animation</span></a></div></article>
+<article class="lab-video-card">
+  <video controls playsinline preload="none" poster="forestrobo/videos/v2-poster.jpg" aria-label="断联条件下的盲态巡航仿真动画"><source src="forestrobo/videos/v2_blackout_blind_cruise.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
+  <div class="lab-video-copy"><h3><span data-lang="zh">断联条件下的盲态巡航</span><span data-lang="en">Navigation during sensor blackout</span></h3><p data-lang="zh">模拟外感受暂时失效，利用软置信门控和 GRU 本体感觉记忆维持运动控制，展示陡坡导航过程。</p><p data-lang="en">Soft confidence gating and GRU proprioceptive memory support slope navigation during simulated exteroceptive outages.</p><a href="forestrobo/videos/v2_blackout_blind_cruise.mp4" target="_blank" rel="noreferrer"><span data-lang="zh">单独打开动画</span><span data-lang="en">Open animation</span></a></div></article>
+<article class="lab-video-card">
+  <video controls playsinline preload="none" poster="forestrobo/videos/v3-poster.jpg" aria-label="中文指令驱动的协同疏枝仿真动画"><source src="forestrobo/videos/v3_nl_selective_pruning.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
+  <div class="lab-video-copy"><h3><span data-lang="zh">中文指令驱动的协同疏枝</span><span data-lang="en">Language-guided selective pruning</span></h3><p data-lang="zh">将中文育林指令转为结构化任务，协调轮足姿态与五轴机械臂，展示高低位枝条的选择性处理。</p><p data-lang="en">Structured tasks derived from Chinese instructions coordinate the wheel-legged base and five-axis arm.</p><a href="forestrobo/videos/v3_nl_selective_pruning.mp4" target="_blank" rel="noreferrer"><span data-lang="zh">单独打开动画</span><span data-lang="en">Open animation</span></a></div></article>
+<article class="lab-video-card">
+  <video controls playsinline preload="none" poster="forestrobo/videos/v4-poster.jpg" aria-label="竹林配比优化与平茬归堆仿真动画"><source src="forestrobo/videos/v4_bamboo_243_thinning.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
+  <div class="lab-video-copy"><h3><span data-lang="zh">竹林配比优化与平茬归堆</span><span data-lang="en">Bamboo thinning and stacking</span></h3><p data-lang="zh">按细、中、粗竹 2:4:3 保留配额规划作业序列，展示由外向内平茬及先收臂后回转的归堆策略。</p><p data-lang="en">A 2:4:3 retention quota guides thinning order, followed by a tuck-before-slew stacking motion.</p><a href="forestrobo/videos/v4_bamboo_243_thinning.mp4" target="_blank" rel="noreferrer"><span data-lang="zh">单独打开动画</span><span data-lang="en">Open animation</span></a></div></article>
+<article class="lab-video-card">
+  <video controls playsinline preload="none" poster="forestrobo/videos/v5-poster.jpg" aria-label="混交样地分层与碳汇核证仿真动画"><source src="forestrobo/videos/v5_insitu_carbon_audit.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
+  <div class="lab-video-copy"><h3><span data-lang="zh">混交样地分层与碳汇核证</span><span data-lang="en">Mixed-stand carbon accounting</span></h3><p data-lang="zh">展示乔竹分层识别、机械臂悬停力矩称重与参数递推标定，将样地作业衔接到碳储量核算。</p><p data-lang="en">Layered tree–bamboo separation, simulated torque-based weighing and recursive calibration connect plot operations to carbon accounting.</p><a href="forestrobo/videos/v5_insitu_carbon_audit.mp4" target="_blank" rel="noreferrer"><span data-lang="zh">单独打开动画</span><span data-lang="en">Open animation</span></a></div></article></div>
   </section>
 
   <section class="section" id="current-work">
@@ -556,18 +614,12 @@
 
   <section class="section" id="awards"><h2><span data-lang="zh">获奖与教育经历</span><span data-lang="en">Awards and Education</span></h2><div class="grid2"><div class="mini"><h3><span data-lang="zh">AI + 应急管理科技创新大赛 · 决赛三等奖</span><span data-lang="en">AI + Emergency Management Competition · Third Prize</span></h3><div class="meta">2026.09 · <span data-lang="zh">鸿蒙团队负责人 · 同济大学</span><span data-lang="en">Hongmeng Team Lead · Tongji University</span></div><p data-lang="zh">2026年中国（广西）—东盟“人工智能+应急管理”科技创新大赛，赛道五（高校与东盟特色）决赛三等奖。项目：震韧智感——AI驱动的城市抗震韧性多源时空感知与智能研判平台。</p><p data-lang="en">Third Prize in the final round, Track 5 (Universities and ASEAN), 2026 China (Guangxi)–ASEAN AI + Emergency Management Innovation Competition. Led the team behind an AI-driven platform for multi-source spatiotemporal sensing and urban seismic-resilience analysis.</p></div><div class="mini"><h3><span data-lang="zh">青年地理学者奖 - 最佳论文</span><span data-lang="en">Young Geographers Award - Best Paper</span></h3><div class="meta"><span data-lang="zh">第15届中日韩地理学联合会议，首尔，2023</span><span data-lang="en">15th Korea-China-Japan Joint Conference on Geography, Seoul, 2023</span></div><p class="muted" data-lang="zh">论文主题：韧性与城市更新政策，基于自上而下和自下而上策略的实证研究。</p><p class="muted" data-lang="en">Resilience and Urban Regeneration Policies. Empirical Research from Top-Down and Bottom-Up Strategies.</p></div><div class="mini"><h3><span data-lang="zh">教育经历</span><span data-lang="en">Education</span></h3><ul data-lang="zh"><li>同济大学，建筑学博士研究生，2021 - 至今。</li><li>梅西大学访问学者，2022。</li><li>北京大学，风景园林硕士，2008 - 2010。</li><li>四川农业大学，风景园林本科，2003 - 2007。</li></ul><ul data-lang="en"><li>Ph.D. Candidate in Architecture, Tongji University, 2021 - Present.</li><li>Visiting Scholar, Massey University, 2022.</li><li>M.S. in Landscape Architecture, Peking University, 2008 - 2010.</li><li>B.Agr. in Landscape Architecture, Sichuan Agricultural University, 2003 - 2007.</li></ul></div></div></section>
 
-  <section class="section" id="resumes">
-    <div class="section-head"><h2><span data-lang="zh">简历下载</span><span data-lang="en">Download My CV</span></h2><p class="section-note"><span data-lang="zh">20261108 更新 · 中英文 · 沿用原 Awesome CV 排版</span><span data-lang="en">Updated 20261108 · Chinese and English · Original Awesome CV layout</span></p></div>
-    <div class="grid2">
-<article class="project-card"><h3><span data-lang="zh">嵌入式应用 / 具身智能 / 软硬件协同</span><span data-lang="en">Embedded Applications / Embodied AI</span></h3><p class="muted" data-lang="zh">突出视频算法实现、智能台灯UI与代码优化、InSAR监测及雷达角反射器相关研发实践。</p><p class="muted" data-lang="en">Highlights video-algorithm implementation, smart-lamp UI/code, InSAR monitoring, and radar-reflector research.</p><div class="inline-actions"><a class="btn" href="assets/resumes/20261108/Chunlin_Bian_Embedded_CN_20261108.pdf?v=20261108-portrait" target="_blank" rel="noreferrer">中文 PDF</a><a class="btn" href="assets/resumes/20261108/Chunlin_Bian_Embedded_EN_20261108.pdf?v=20261108-nameweight" target="_blank" rel="noreferrer">English PDF</a></div></article>
-<article class="project-card"><h3><span data-lang="zh">全栈开发 / AI应用 / 城市智能系统</span><span data-lang="en">Full-Stack Development / AI Applications</span></h3><p class="muted" data-lang="zh">突出股伴AI的前后端、数据接口与AI工作流，结合视频分析和智能台灯实践，保留科研与规划工作基础。</p><p class="muted" data-lang="en">Emphasizes StockMate AI frontend/backend delivery, data APIs, and AI workflows, alongside video-analysis and smart-lamp practice.</p><div class="inline-actions"><a class="btn" href="assets/resumes/20261108/Chunlin_Bian_FullStack_CN_20261108.pdf?v=20261108-portrait" target="_blank" rel="noreferrer">中文 PDF</a><a class="btn" href="assets/resumes/20261108/Chunlin_Bian_FullStack_EN_20261108.pdf?v=20261108-nameweight" target="_blank" rel="noreferrer">English PDF</a></div></article>
-    </div>
-  </section>
+
 
   <section class="section" id="contact"><h2><span data-lang="zh">联系</span><span data-lang="en">Contact</span></h2><div class="contact-grid"><div class="contact-card"><b>Email</b><br><a href="mailto:bcl200n@163.com">bcl200n@163.com</a></div><div class="contact-card"><b>GitHub</b><br><a href="https://github.com/bcl200n" target="_blank" rel="noreferrer">github.com/bcl200n</a></div><div class="contact-card"><b>LinkedIn</b><br><a href="https://www.linkedin.com/in/chunlin-bian-67b9a229/" target="_blank" rel="noreferrer">linkedin.com/in/chunlin-bian-67b9a229</a></div><div class="contact-card"><b>ResearchGate</b><br><a href="https://www.researchgate.net/profile/Chun-Bian" target="_blank" rel="noreferrer">researchgate.net/profile/Chun-Bian</a></div><div class="contact-card"><b>Google Scholar</b><br><a href="https://scholar.google.com/scholar?q=%22Chunlin+Bian%22" target="_blank" rel="noreferrer"><span data-lang="zh">搜索 Chunlin Bian</span><span data-lang="en">Search Chunlin Bian</span></a></div><div class="contact-card"><b><span data-lang="zh">主页</span><span data-lang="en">Homepage</span></b><br><a href="https://bcl200n.github.io/">https://bcl200n.github.io/</a></div></div></section>
 </main>
 
-<footer>© <span id="year"></span> Chunlin Bian. Last updated: 2026-11-08 · 20261108.</footer>
+<footer>© <span id="year"></span> Chunlin Bian. Last updated: 2026-11-30.</footer>
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
   function setSiteLanguage(lang) {
