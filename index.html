@@ -366,7 +366,7 @@
   .lab-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
   .lab-video-card{border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden;min-width:0}
   .section{scroll-margin-top:90px}
-  .lab-video-card video{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;background:#101b24}
+  .lab-video-card video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#101b24}
   .lab-video-copy{padding:18px}.lab-video-copy p{font-size:15px;color:#48586b}.lab-video-copy a{font-size:14px;font-weight:700}
   @media(max-width:720px){.academic-cv{display:block}.academic-cv .inline-actions{max-width:none;margin-top:16px}.lab-video-grid{grid-template-columns:1fr}.navlinks{font-size:14px}}
 </style>
@@ -536,19 +536,19 @@
     <p class="lab-context" data-lang="zh"><strong>验证阶段：</strong>以下机器狗动画为 MuJoCo 刚体接触动力学仿真。书稿报告了900万步教师训练与16轮 DAgger 蒸馏；真实地形数据用于构建仿真环境，实机部署与长期野外验证仍待推进。</p>
     <p class="lab-context" data-lang="en"><strong>Validation stage:</strong> The robot animations show MuJoCo rigid-body contact simulations. The manuscript reports 9 million teacher-training steps and 16 DAgger rounds. Real terrain data informs the simulation; hardware deployment and long-term field validation remain future work.</p>
     <div class="lab-video-grid"><article class="lab-video-card">
-  <video controls playsinline preload="none" poster="forestrobo/videos/v1-poster.jpg" aria-label="陡脊自主绕行仿真动画"><source src="forestrobo/videos/v1_steep_ridge_detour.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
+  <video data-inline-preview muted loop controls playsinline preload="metadata" poster="forestrobo/videos/v1-poster.jpg" aria-label="陡脊自主绕行仿真动画"><source src="forestrobo/videos/v1_steep_ridge_detour.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
   <div class="lab-video-copy"><h3><span data-lang="zh">陡脊自主绕行</span><span data-lang="en">Steep-ridge detour</span></h3><p data-lang="zh">在正面不可直攀的陡脊场景中，结合局部地形建图与 CVaR 测地线规划，寻找侧翼可通行路径。</p><p data-lang="en">Local terrain mapping and CVaR geodesic planning route the robot around an unclimbable ridge.</p><a href="forestrobo/videos/v1_steep_ridge_detour.mp4" target="_blank" rel="noreferrer"><span data-lang="zh">单独打开动画</span><span data-lang="en">Open animation</span></a></div></article>
 <article class="lab-video-card">
-  <video controls playsinline preload="none" poster="forestrobo/videos/v2-poster.jpg" aria-label="断联条件下的盲态巡航仿真动画"><source src="forestrobo/videos/v2_blackout_blind_cruise.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
+  <video data-inline-preview muted loop controls playsinline preload="metadata" poster="forestrobo/videos/v2-poster.jpg" aria-label="断联条件下的盲态巡航仿真动画"><source src="forestrobo/videos/v2_blackout_blind_cruise.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
   <div class="lab-video-copy"><h3><span data-lang="zh">断联条件下的盲态巡航</span><span data-lang="en">Navigation during sensor blackout</span></h3><p data-lang="zh">模拟外感受暂时失效，利用软置信门控和 GRU 本体感觉记忆维持运动控制，展示陡坡导航过程。</p><p data-lang="en">Soft confidence gating and GRU proprioceptive memory support slope navigation during simulated exteroceptive outages.</p><a href="forestrobo/videos/v2_blackout_blind_cruise.mp4" target="_blank" rel="noreferrer"><span data-lang="zh">单独打开动画</span><span data-lang="en">Open animation</span></a></div></article>
 <article class="lab-video-card">
-  <video controls playsinline preload="none" poster="forestrobo/videos/v3-poster.jpg" aria-label="中文指令驱动的协同疏枝仿真动画"><source src="forestrobo/videos/v3_nl_selective_pruning.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
+  <video data-inline-preview muted loop controls playsinline preload="metadata" poster="forestrobo/videos/v3-poster.jpg" aria-label="中文指令驱动的协同疏枝仿真动画"><source src="forestrobo/videos/v3_nl_selective_pruning.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
   <div class="lab-video-copy"><h3><span data-lang="zh">中文指令驱动的协同疏枝</span><span data-lang="en">Language-guided selective pruning</span></h3><p data-lang="zh">将中文育林指令转为结构化任务，协调轮足姿态与五轴机械臂，展示高低位枝条的选择性处理。</p><p data-lang="en">Structured tasks derived from Chinese instructions coordinate the wheel-legged base and five-axis arm.</p><a href="forestrobo/videos/v3_nl_selective_pruning.mp4" target="_blank" rel="noreferrer"><span data-lang="zh">单独打开动画</span><span data-lang="en">Open animation</span></a></div></article>
 <article class="lab-video-card">
-  <video controls playsinline preload="none" poster="forestrobo/videos/v4-poster.jpg" aria-label="竹林配比优化与平茬归堆仿真动画"><source src="forestrobo/videos/v4_bamboo_243_thinning.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
+  <video data-inline-preview muted loop controls playsinline preload="metadata" poster="forestrobo/videos/v4-poster.jpg" aria-label="竹林配比优化与平茬归堆仿真动画"><source src="forestrobo/videos/v4_bamboo_243_thinning.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
   <div class="lab-video-copy"><h3><span data-lang="zh">竹林配比优化与平茬归堆</span><span data-lang="en">Bamboo thinning and stacking</span></h3><p data-lang="zh">按细、中、粗竹 2:4:3 保留配额规划作业序列，展示由外向内平茬及先收臂后回转的归堆策略。</p><p data-lang="en">A 2:4:3 retention quota guides thinning order, followed by a tuck-before-slew stacking motion.</p><a href="forestrobo/videos/v4_bamboo_243_thinning.mp4" target="_blank" rel="noreferrer"><span data-lang="zh">单独打开动画</span><span data-lang="en">Open animation</span></a></div></article>
 <article class="lab-video-card">
-  <video controls playsinline preload="none" poster="forestrobo/videos/v5-poster.jpg" aria-label="混交样地分层与碳汇核证仿真动画"><source src="forestrobo/videos/v5_insitu_carbon_audit.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
+  <video data-inline-preview muted loop controls playsinline preload="metadata" poster="forestrobo/videos/v5-poster.jpg" aria-label="混交样地分层与碳汇核证仿真动画"><source src="forestrobo/videos/v5_insitu_carbon_audit.mp4" type="video/mp4"><span data-lang="zh">请使用下方链接打开动画。</span><span data-lang="en">Open the animation using the link below.</span></video>
   <div class="lab-video-copy"><h3><span data-lang="zh">混交样地分层与碳汇核证</span><span data-lang="en">Mixed-stand carbon accounting</span></h3><p data-lang="zh">展示乔竹分层识别、机械臂悬停力矩称重与参数递推标定，将样地作业衔接到碳储量核算。</p><p data-lang="en">Layered tree–bamboo separation, simulated torque-based weighing and recursive calibration connect plot operations to carbon accounting.</p><a href="forestrobo/videos/v5_insitu_carbon_audit.mp4" target="_blank" rel="noreferrer"><span data-lang="zh">单独打开动画</span><span data-lang="en">Open animation</span></a></div></article></div>
   </section>
 
@@ -637,5 +637,6 @@
   });
   setSiteLanguage(localStorage.getItem('siteLanguage') || 'zh');
 </script>
+<script src="assets/lab-video.js?v=20261130-inline" defer></script>
 </body>
 </html>
